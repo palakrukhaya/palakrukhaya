@@ -1,5 +1,5 @@
 <h2 align="center">Hi, I'm Palak 🌸</h2>
-<p align="center"><b>AI-Focused Full-Stack Engineer</b> · Engineer by profession, dreamer by default.</p>
+<p align="center"><b>Full-Stack Engineer</b> · Engineer by profession, dreamer by default.</p>
 <p align="center"><i>I turn blank folders into products people actually use — from 0-to-1 SaaS to platforms serving 350K+ users.</i></p>
 
 <p align="center">
